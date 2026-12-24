@@ -24,4 +24,5 @@ I start from a problem I actually have, decide how the system should behave, and
 
 ## Contact
 
-[emirhan.simsek@agu.edu.tr](mailto:emirhan.simsek@agu.edu.tr)
+- Email: [emirhan.simsek@agu.edu.tr](mailto:emirhan.simsek@agu.edu.tr)
+- LinkedIn: [Emirhan Şimşek](https://www.linkedin.com/in/emirhan-%C5%9Fim%C5%9Fek-0157b0407)
