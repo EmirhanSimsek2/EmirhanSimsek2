@@ -2,10 +2,9 @@
 
 I'm a second-year Electrical and Electronics Engineering student at Abdullah Gül University in Kayseri, Türkiye. My main interest is power electronics, and I like projects where hardware and software meet.
 
-## What I'm working on
+## Currently learning
 
-- **TEKNOFEST 2027, Satcom-on-the-Move:** I'm part of a four-person university team building a two-axis terminal that has to stay on target while its platform moves.
-- **Learning:** power electronics, circuit simulation in LTspice and PCB design in KiCad.
+Power electronics, circuit simulation in LTspice and PCB design in KiCad.
 
 ## Projects
 
